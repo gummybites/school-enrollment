@@ -1,0 +1,9 @@
+.registration { background: #fff; font-size: .9rem; }
+.registration .signature { border-top: 1px solid #000; margin: 0 15%; padding-top: .25rem; }
+@media print {
+    @page { size: A4; margin: 12mm; }
+    .registration { font-size: 10pt; }
+    .registration .container { max-width: none; padding: 0 !important; }
+    /* keep the two-column layout on paper */
+    .registration tr, .registration .signature { break-inside: avoid; }
+}

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Runs the project-local PHP if present, otherwise the one on PATH.
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+if [ -x "$ROOT/.tools/php/php" ]; then exec "$ROOT/.tools/php/php" "$@"; fi
+exec php "$@"
